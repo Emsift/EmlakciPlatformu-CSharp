@@ -1,0 +1,96 @@
+﻿{
+  "İstanbul": {
+    "Kadıköy": [
+      "Caferağa",
+      "Fenerbahçe",
+      "Göztepe",
+      "Koşuyolu",
+      "Moda",
+      "Suadiye"
+    ],
+    "Üsküdar": [
+      "Acıbadem",
+      "Altunizade",
+      "Kuzguncuk"
+    ],
+    "Beşiktaş": [
+      "Abbasağa",
+      "Akat",
+      "Levent",
+      "Ortaköy"
+    ],
+    "Ataşehir": [
+      "Atatürk",
+      "İçerenköy",
+      "Küçükbakkalköy"
+    ],
+    "Şişli": [
+      "Esentepe",
+      "Fulya",
+      "Harbiye"
+    ],
+    "Bakırköy": [
+      "Ataköy 1. Kısım",
+      "Kartaltepe",
+      "Yeşilköy"
+    ]
+  },
+  "Ankara": {
+    "Çankaya": [
+      "Ayrancı",
+      "Bahçelievler",
+      "Birlik",
+      "Gaziosmanpaşa",
+      "Kızılay"
+    ],
+    "Keçiören": [
+      "Etlik",
+      "Ovacık"
+    ],
+    "Yenimahalle": [
+      "Batıkent",
+      "Demetevler",
+      "İvedik"
+    ]
+  },
+  "İzmir": {
+    "Karşıyaka": [
+      "Aksoy",
+      "Bostanlı",
+      "Mavişehir"
+    ],
+    "Bornova": [
+      "Erzene",
+      "Kazımdirik",
+      "Mevlana"
+    ],
+    "Konak": [
+      "Alsancak",
+      "Güzelyalı",
+      "Kültür"
+    ]
+  },
+  "Bursa": {
+    "Nilüfer": [
+      "Balat",
+      "Görükle",
+      "İhsaniye"
+    ],
+    "Osmangazi": [
+      "Altıparmak",
+      "Çekirge"
+    ]
+  },
+  "Antalya": {
+    "Muratpaşa": [
+      "Bahçelievler",
+      "Fener",
+      "Lara"
+    ],
+    "Konyaaltı": [
+      "Arapsuyu",
+      "Hurma",
+      "Liman"
+    ]
+  }
+}

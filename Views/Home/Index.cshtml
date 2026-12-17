@@ -1,0 +1,24 @@
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+<!doctype html>
+<html lang="tr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Emlakçı Platformu</title><link rel="stylesheet" href="/style.css"><script type="module" src="~/app.mjs" asp-append-version="true"></script></head>
+<body class="signed-out">
+<a href="#main" class="skip">İçeriğe geç</a>
+<div class="shell">
+ <aside class="sidebar">
+  <a class="brand" href="#customers"><span class="logo" aria-hidden="true">⌂</span><span>Emlakçı<span class="brand-sub">Platformu</span></span></a>
+  <nav id="nav" aria-label="Emlakçı Platformu"></nav>
+  <div class="profile"><button id="logout" class="secondary" type="button" hidden>Çıkış Yap</button></div>
+ </aside>
+ <div class="workspace">
+  <header class="top"><span>Emlakçı Platformu</span><span id="account" class="account"></span></header>
+  <main id="main" tabindex="-1"><p>Yükleniyor…</p></main>
+ </div>
+</div>
+<div id="announcer" class="sr" role="status"></div>
+<dialog id="report"></dialog>
+</body>
+</html>
+
+
